@@ -13,3 +13,9 @@ python src/evaluate.py path/to/image.png --output-dir results
 
 The downsampled image is shared by both reconstruction methods, so MAE, RMSE, and
 PSNR can be compared fairly against the original reference image.
+
+## Verify
+
+```powershell
+python -m unittest discover -s tests -v
+```
